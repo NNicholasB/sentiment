@@ -1,0 +1,60 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background: linear-gradient(
+    135deg,
+    #8aa8e9,
+    #586cdd,
+    #1931bb
+  );
+    min-height: 100vh;
+  color:white;
+}
+
+
+.container{
+     display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-top:40px;
+  color: white;
+}
+input{
+  width:100%;
+  padding:10px;
+  border-radius:6px;
+  border:none;
+  margin-bottom:10px;
+}
+
+.resultado{
+  margin-top:20px;
+  font-size:20px;
+  font-weight:bold;
+}
+.buttonP{
+  background-color:#1b1392 ;
+  color:white;
+  padding:10px 20px ;
+ display:block;
+  margin:auto;
+  border: 0;
+  border-radius:6px ;
+}
+
+.buttonP:hover{
+  background-color:#0e0950;
+}
+.desativado{
+     background-color:#79797a ;
+  color:#79797a;
+  padding:10px 20px ;
+ display:block;
+  margin:auto;
+  border: 0;
+  border-radius:6px ;
+}
