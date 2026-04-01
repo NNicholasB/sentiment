@@ -1,0 +1,117 @@
+.menuAuth {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+}
+.menuButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: #f8f9fa;
+  }
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #6366f1;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.dropdownCard {
+  position: absolute;
+  right: 0;
+  top: 50px;
+  width: 280px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  animation: fadeDropdown 0.15s ease;
+  z-index: 999;
+
+  h6 {
+    margin-bottom: 15px;
+    font-weight: 600;
+  }
+
+  hr {
+    margin: 16px 0;
+  }
+
+  p {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+.inputAuth {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.loginBtn {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  font-weight: 500;
+  margin-bottom: 10px;
+  transition: all 0.2s;
+
+  &:hover {
+    background: #5457e0;
+  }
+}
+
+.googleBtn {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+  transition: all 0.2s;
+
+  &:hover {
+    background: #f8f9fa;
+  }
+}
+
+.linkBtn {
+  border: none;
+  background: none;
+  color: #6366f1;
+  margin-left: 5px;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+@keyframes fadeDropdown {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}

@@ -14,7 +14,7 @@ export default function Home() {
     const [resultado,setResultado] = useState<any>(null)
 
   async function enviarTexto(){
-    const resultado=await fetch("/api/",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({texto:texto})})
+    const resultado=await fetch("/model/",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({texto:texto})})
     const data=await resultado.json()
     setResultado(data)
     console.log(data)
@@ -25,14 +25,13 @@ export default function Home() {
   if(resultado){
   const score=[resultado[0][0].score];
   const conf=+score*100
-  const confi=conf.toPrecision(2)
+   confi=conf.toPrecision(2)
 
   }
   return (
     <div>
         <MenuLado/>
-      <div>
-      
+      <div>      
         <Container maxWidth="sm" className="container">
           <p>Sentimento do Dia</p>
         <input type="text" value={texto} onChange={(e)=>setTexto(e.target.value)} />
